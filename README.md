@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 `--Platform Documentation--`
 Problem Statement
 
@@ -89,3 +90,7 @@ Usage
     - `Simulations.jsx` - Intervention simulation interface
     - `api.jsx` - Data service for AGWAA and FS-COR APIs
     - `predictor.jsx` - TensorFlow.js model for predictions and simulations
+=======
+# nutrition-insights-vite-
+Hackathon Challenge Track 3: Inclusive Nutrition Policies -Nutrition  and `Hidden Hunger Insights
+>>>>>>> de47d653e72043b1501b6ad7868812671c6764de
